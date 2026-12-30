@@ -1,0 +1,60 @@
+{
+  "name": "@dsh-local/view-b5f8fe34-ee9f-478b-9236-376fb5d0de99",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Efficiency platform workbench in the DSH left sidebar: my USER_STORE requirements and BUG items, with filters, details, attachments, grouped subtasks, subtask creation and status changes.",
+  "license": "MIT",
+  "author": "x-cc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/147966699/dsh-efficiency-workbench.git"
+  },
+  "homepage": "https://github.com/147966699/dsh-efficiency-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/147966699/dsh-efficiency-workbench/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "efficiency-platform",
+    "workbench"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

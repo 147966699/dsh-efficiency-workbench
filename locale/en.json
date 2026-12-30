@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Efficiency platform workbench",
+    "description": "Adds a persistent Efficiency platform workbench to the left sidebar. Sign in with your platform account to read your USER_STORE requirements and BUG items, refresh, search and filter by version and status, open details, attachments and subtasks grouped by assignee, create a subtask for a requirement, change a subtask status, and change a requirement or BUG status. Sign-in credentials are kept only in this machine's DSH credential store. There are no approvals, scheduled refreshes or other writes. The default server is https://devops-prod.qzhlkj.net and can be changed on the sign-in screen."
+  }
+}

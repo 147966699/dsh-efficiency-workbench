@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="epw-icon-board" x1="8" y1="6" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6AA6FF"/>
+      <stop offset="1" stop-color="#3866D6"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="6.4" width="22" height="23.2" rx="4.8" fill="url(#epw-icon-board)"/>
+  <rect x="10.5" y="10.2" width="5.1" height="8.8" rx="1.6" fill="#F7FAFF"/>
+  <rect x="17.3" y="10.2" width="8.2" height="3.5" rx="1.55" fill="#CFE0FF"/>
+  <rect x="17.3" y="15.5" width="8.2" height="3.5" rx="1.55" fill="#CFE0FF"/>
+  <rect x="10.5" y="21" width="15" height="3.5" rx="1.55" fill="#CFE0FF"/>
+  <circle cx="26.9" cy="26.3" r="5.3" fill="#FFD166"/>
+  <path d="M24.6 26.4l1.55 1.65 2.85-3.2" stroke="#23406F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
